@@ -15,7 +15,7 @@ How my personal knowledge base is set up, synced, and used across projects.
 ## Repo details
 
 - **GitHub repo:** https://github.com/brooket-brooket/knowledge-base
-- **Local path:** `/Users/bthompson/Brooke's AI Workspace`
+- **Local path:** `~/personal/brooke-kb`
 - **Branch:** `main`
 - **Visibility:** Public
 
@@ -40,7 +40,7 @@ The `kb-sync` function lives in `~/.zshrc`:
 
 ```bash
 kb-sync() {
-  cd "/Users/bthompson/Brooke's AI Workspace" &&
+  cd "~/personal/brooke-kb" &&
   git add . &&
   git commit -m "Update knowledge base — $(date +%Y-%m-%d)" &&
   git push &&
